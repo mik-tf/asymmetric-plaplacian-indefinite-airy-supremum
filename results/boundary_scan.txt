@@ -1,0 +1,53 @@
+1. NON-SIGN-CHANGING & SINGLE-SIGN-CHANGE ASYMMETRIC CONCAVE WEIGHTS (p=1.5, 2.0, 3.0)
+  p=1.5, constant w=1                          : lam1=  1.8805, lam2=  5.3187, ratio= 2.82843 < 4.75014
+  p=1.5, asymmetric linear 1 + 0.6*x           : lam1=  1.8460, lam2=  5.3590, ratio= 2.90299 < 4.75014
+  p=1.5, single-zero boundary 1 + x            : lam1=  1.7902, lam2=  5.3752, ratio= 3.00253 < 4.75014
+  p=1.5, single-crossing 0.2 + x               : lam1=  5.3659, lam2= 17.6873, ratio= 3.29623 < 4.75014
+  p=1.5, asymmetric parabola 1 - 0.5*(x-0.3)^2 : lam1=  2.1620, lam2=  6.5516, ratio= 3.03034 < 4.75014
+  p=2.0, constant w=1                          : lam1=  2.4674, lam2=  9.8696, ratio= 4.00000 < 12.08747
+  p=2.0, asymmetric linear 1 + 0.6*x           : lam1=  2.4302, lam2= 10.0334, ratio= 4.12868 < 12.08747
+  p=2.0, single-zero boundary 1 + x            : lam1=  2.3695, lam2= 10.2358, ratio= 4.31976 < 12.08747
+  p=2.0, single-crossing 0.2 + x               : lam1=  7.5954, lam2= 39.5511, ratio= 5.20723 < 12.08747
+  p=2.0, asymmetric parabola 1 - 0.5*(x-0.3)^2 : lam1=  2.7581, lam2= 12.1106, ratio= 4.39088 < 12.08747
+  p=3.0, constant w=1                          : lam1=  3.5361, lam2= 28.2888, ratio= 8.00000 < 103.39164
+  p=3.0, asymmetric linear 1 + 0.6*x           : lam1=  3.5027, lam2= 29.0511, ratio= 8.29403 < 103.39164
+  p=3.0, single-zero boundary 1 + x            : lam1=  3.4465, lam2= 30.2986, ratio= 8.79112 < 103.39164
+  p=3.0, single-crossing 0.2 + x               : lam1= 12.3033, lam2=158.4250, ratio=12.87666 < 103.39164
+  p=3.0, asymmetric parabola 1 - 0.5*(x-0.3)^2 : lam1=  3.8515, lam2= 34.6432, ratio= 8.99473 < 103.39164
+
+2. NEAR-BOUNDARY B -> 1+ ON [0, B] FOR h(x) = 1 - x (p=1.5, 2.0, 3.0)
+  p=1.5, B=1.02: N= 2.83661, D= 9.99311, D/N=  3.52290 < 4.75014
+  p=1.5, B=1.10: N= 2.64044, D= 9.54082, D/N=  3.61335 < 4.75014
+  p=1.5, B=1.50: N= 2.07526, D= 8.55449, D/N=  4.12212 < 4.75014
+  p=1.5, B=2.50: N= 1.78148, D= 8.42572, D/N=  4.72962 < 4.75014
+  p=2.0, B=1.02: N= 3.36824, D=18.53370, D/N=  5.50249 < 12.08747
+  p=2.0, B=1.10: N= 2.99098, D=17.09354, D/N=  5.71503 < 12.08747
+  p=2.0, B=1.50: N= 1.91326, D=13.59708, D/N=  7.10675 < 12.08747
+  p=2.0, B=2.50: N= 1.16691, D=12.78265, D/N= 10.95426 < 12.08747
+  p=3.0, B=1.02: N= 4.30364, D=52.91595, D/N= 12.29564 < 103.39164
+  p=3.0, B=1.10: N= 3.51006, D=45.48982, D/N= 12.95982 < 103.39164
+  p=3.0, B=1.50: N= 1.56144, D=28.06215, D/N= 17.97202 < 103.39164
+  p=3.0, B=2.50: N= 0.48468, D=23.27210, D/N= 48.01579 < 103.39164
+
+3. ASYMMETRIC CONCAVE POLYGONS WITH h(0)=0 AND h(0)>0 ON [0, B]
+  p=1.5, tent h(0)=0 peak at 0.5, B=3.5  : D/N= 3.11396 < 4.75014
+  p=1.5, ramp+drop h(0)=0.6, B=4.0       : D/N= 3.76313 < 4.75014
+  p=1.5, wholly pos B=1, h(x)=x          : D/N= 2.05622 < 4.75014
+  p=2.0, tent h(0)=0 peak at 0.5, B=3.5  : D/N= 5.78911 < 12.08747
+  p=2.0, ramp+drop h(0)=0.6, B=4.0       : D/N= 7.87321 < 12.08747
+  p=2.0, wholly pos B=1, h(x)=x          : D/N= 2.41871 < 12.08747
+  p=2.5, tent h(0)=0 peak at 0.5, B=3.5  : D/N=12.40231 < 33.90810
+  p=2.5, ramp+drop h(0)=0.6, B=4.0       : D/N=18.67178 < 33.90810
+  p=2.5, wholly pos B=1, h(x)=x          : D/N= 2.95186 < 33.90810
+
+4. EXTREME SLOPE ASYMMETRY b_L << b_R AT p=2 (P1-FEM N=320)
+  bL= 0.5, bR= 30.0: lam1=   8.1292, lam2=   39.4192, ratio= 4.84908 < 12.08747
+  bL= 1.0, bR= 60.0: lam1=  12.3539, lam2=   63.2249, ratio= 5.11780 < 12.08747
+  bL= 2.0, bR=100.0: lam1=  30.5472, lam2=  203.7603, ratio= 6.67033 < 12.08747
+  bL=10.0, bR= 50.0: lam1= 353.0067, lam2= 3316.1659, ratio= 9.39406 < 12.08747
+
+5. NON-CONCAVE STEP WEIGHTS EXCEED C_p (p=2.0 AND p=3.0)
+  p=2.0, step a=0.04, eps=a^2: lam1=  26.0069, lam2= 1629.2175, ratio=   62.6456 >> C_p=12.0875
+  p=3.0, step a=0.04, eps=a^2: lam1=  26.4809, lam2=56194.0848, ratio= 2122.0639 >> C_p=103.3916
+
+ALL BOUNDARY SCAN CHECKS PASS

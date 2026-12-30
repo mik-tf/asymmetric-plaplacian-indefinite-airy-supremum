@@ -1,0 +1,32 @@
+{
+  "title": "Sharp Concave p-Airy Supremum Without Symmetry for Indefinite Sturm-Liouville Weights",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/asymmetric-plaplacian-indefinite-airy-supremum",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>For 1 &lt; p &lt; infinity and any continuous, possibly asymmetric concave sign-changing weight w on [-1, 1] with max w &gt; 0, we prove that the ratio of the first two positive Dirichlet eigenvalues of the one-dimensional indefinite p-Laplacian satisfies the sharp strict bound lambda_{2,p}^+(w)/lambda_{1,p}^+(w) &lt; (|a_{1,p}|/|a'_{1,p}|)^{p+1} (= 12.087474040854... at p = 2), where -a_{1,p} and -a'_{1,p} are the first zero and first stationary point of the recessive p-Airy solution. Steep tents 1 - b|x| and small asymmetric linear tilts exhaust the supremum as b -&gt; infinity. Seven core structural lemmas are formalized in Lean 4 on Mathlib v4.36.0.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "p-Laplacian",
+    "Sturm-Liouville problem",
+    "indefinite weight",
+    "eigenvalue ratio",
+    "concave weight",
+    "p-Airy equation",
+    "Riccati flux"
+  ],
+  "language": "eng"
+}

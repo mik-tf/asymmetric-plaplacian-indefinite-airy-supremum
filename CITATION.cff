@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Sharp Concave p-Airy Supremum Without Symmetry for Indefinite Sturm-Liouville Weights"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/asymmetric-plaplacian-indefinite-airy-supremum"
+license: CC-BY-4.0
+keywords:
+  - p-Laplacian
+  - Sturm-Liouville problem
+  - indefinite weight
+  - eigenvalue ratio
+  - concave weight
+  - p-Airy equation
+  - Riccati flux

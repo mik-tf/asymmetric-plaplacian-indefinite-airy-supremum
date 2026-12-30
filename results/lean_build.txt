@@ -1,0 +1,70 @@
+$ lake build
+Build completed successfully (18254 jobs).
+$ lake env lean AxiomsCheck.lean
+'AsymPLapAiry.signed_two_piece_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AsymPLapAiry.half_ratio_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AsymPLapAiry.one_crossing_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AsymPLapAiry.secant_defect_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AsymPLapAiry.flux_difference_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AsymPLapAiry.tail_min_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AsymPLapAiry.wall_gain_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+$ lake env leanchecker AsymPLapAiry.Core
+$ lean-challenge-check
+{
+  "ok": true,
+  "challenge": "Challenge.lean",
+  "sha256": "27a8e98498063bf35131572458371e7656ba00f941e459a62bffe2ba72e1e177",
+  "lines": 74,
+  "theorems": [
+    "AsymPLapAiry.signed_two_piece_floor",
+    "AsymPLapAiry.half_ratio_glue",
+    "AsymPLapAiry.one_crossing_impossible",
+    "AsymPLapAiry.secant_defect_zero",
+    "AsymPLapAiry.flux_difference_turn",
+    "AsymPLapAiry.tail_min_strict",
+    "AsymPLapAiry.wall_gain_rpow"
+  ],
+  "modules": [
+    "AsymPLapAiry"
+  ],
+  "axioms": {
+    "AsymPLapAiry.signed_two_piece_floor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AsymPLapAiry.half_ratio_glue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AsymPLapAiry.one_crossing_impossible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AsymPLapAiry.secant_defect_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AsymPLapAiry.flux_difference_turn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AsymPLapAiry.tail_min_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AsymPLapAiry.wall_gain_rpow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}
+
+leanchecker_exit=0

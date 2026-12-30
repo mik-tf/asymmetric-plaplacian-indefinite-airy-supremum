@@ -1,0 +1,59 @@
+1. EXACT p=2 AIRY CONSTANT (60-digit mpmath)
+  |a1|  = 2.33810741045976703848919725245
+  |a1'| = 1.0187929716474710890173247834
+  C_2   = (|a1|/|a1'|)^3 = 12.087474040854077723875
+
+2. p-AIRY INFINITE-WALL CONSTANTS C_p = D_{inf,p} / N_{inf,p} (B=16.0, DOPRI5)
+  p=1.5: N_inf=  1.773783, D_inf=  8.425714, C_p=   4.750139
+  p=2.0: N_inf=  1.057445, D_inf= 12.781840, C_p=  12.087474
+  p=2.5: N_inf=  0.522144, D_inf= 17.704919, C_p=  33.908102
+  p=3.0: N_inf=  0.224975, D_inf= 23.260560, C_p= 103.391637
+  p=4.0: N_inf=  0.030794, D_inf= 36.344577, C_p=1180.267004
+
+3. FINITE-WALL MONOTONICITY IDENTITY d/dB log(D/N) = (p-1)(|n'(B)|^p/N - |u'(B)|^p/D)
+  p=1.5, B=1.4: D/N= 3.99277, FD=0.328077, formula=0.328078, rel_err=2.51e-06
+  p=1.5, B=2.0: D/N= 4.59205, FD=0.119276, formula=0.119276, rel_err=3.16e-06
+  p=2.0, B=1.4: D/N= 6.70762, FD=0.571481, formula=0.571482, rel_err=1.26e-06
+  p=2.0, B=2.0: D/N= 9.30005, FD=0.447013, formula=0.447014, rel_err=4.03e-07
+  p=2.5, B=1.4: D/N=10.65401, FD=0.750065, formula=0.750066, rel_err=5.97e-07
+  p=2.5, B=2.0: D/N=17.25425, FD=0.761045, formula=0.761045, rel_err=8.29e-07
+  p=3.0, B=1.4: D/N=16.39040, FD=0.887158, formula=0.887159, rel_err=3.23e-07
+  p=3.0, B=2.0: D/N=30.27898, FD=1.045357, formula=1.045358, rel_err=1.05e-06
+
+4. ASYMMETRIC CONCAVE FAMILIES AT p=2 (P1-FEM N=350 + CUT-AND-GLUE CHECK)
+  asym tent (bL=1.5, bR=6.0)          : z=-0.1656, w(z)=+0.7516, l2/l1= 8.09319 <= max(D/N)= 8.38148 < 12.08747
+  asym tent (bL=2.0, bR=12.0)         : z=-0.1419, w(z)=+0.7161, l2/l1= 8.68255 <= max(D/N)=10.68844 < 12.08747
+  asym tilted tent (b=3.5, eps=0.5)   : z=+0.0277, w(z)=+0.9168, l2/l1=11.81170 <= max(D/N)=11.88208 < 12.08747
+  off-center quadratic 1 - 6*(x-0.2)^2: z=+0.1999, w(z)=+1.0000, l2/l1= 8.37754 <= max(D/N)= 8.98209 < 12.08747
+  single-crossing linear 0.2 + x      : z=+0.4865, w(z)=+0.6865, l2/l1= 5.20756 <= max(D/N)= 9.94722 < 12.08747
+
+4b. EXACT 90-DIGIT AIRY MATCHING FOR SYMMETRIC & ASYMMETRIC TILTED TENTS AT p=2
+  b= 10.0, eps=0.50 (bL= 10.5, bR=  9.5): ratio=12.06737225407035 < C_2 (gap=0.0201)
+  b= 20.0, eps=0.00 (bL= 20.0, bR= 20.0): ratio=12.08747404085408 < C_2 (gap=9.352e-49)
+  b= 25.0, eps=0.40 (bL= 25.4, bR= 24.6): ratio=12.08541157491658 < C_2 (gap=0.002062)
+  b= 50.0, eps=0.20 (bL= 50.2, bR= 49.8): ratio=12.08734510960675 < C_2 (gap=0.0001289)
+  b=100.0, eps=0.10 (bL=100.1, bR= 99.9): ratio=12.08746598254512 < C_2 (gap=8.058e-6)
+
+5. NONLINEAR p-LAPLACIAN ASYMMETRIC FAMILIES (p=1.5, 2.5, 3.0)
+  p=1.5, asym tent (bL=2, bR=8)        : lam1=  10.8838, lam2=   46.4930, ratio=  4.27175 < C_p=  4.75014
+  p=1.5, tilted tent (b=12, eps=0.5)   : lam1=  73.5620, lam2=  349.1607, ratio=  4.74648 < C_p=  4.75014
+  p=1.5, off-center quad 1-5(x-0.15)^2 : lam1=   4.9803, lam2=   20.4765, ratio=  4.11150 < C_p=  4.75014
+  p=2.5, asym tent (bL=2, bR=8)        : lam1=  14.1151, lam2=  294.0407, ratio= 20.83159 < C_p= 33.90810
+  p=2.5, tilted tent (b=12, eps=0.5)   : lam1= 259.5738, lam2= 8788.0220, ratio= 33.85558 < C_p= 33.90810
+  p=2.5, off-center quad 1-5(x-0.15)^2 : lam1=   5.7639, lam2=   90.8873, ratio= 15.76824 < C_p= 33.90810
+  p=3.0, asym tent (bL=2, bR=8)        : lam1=  14.4497, lam2=  676.5613, ratio= 46.82167 < C_p=103.39164
+  p=3.0, tilted tent (b=12, eps=0.5)   : lam1= 387.2394, lam2=39959.2255, ratio=103.18997 < C_p=103.39164
+  p=3.0, off-center quad 1-5(x-0.15)^2 : lam1=   6.0714, lam2=  174.7679, ratio= 28.78545 < C_p=103.39164
+
+6. SYMMETRIC & ASYMMETRIC TILTED TENT EXHAUSTION (p=1.5, 2.0, 3.0)
+  p=1.5, b= 5.0, eps=0.0600: ratio=  4.749832 (gap=+3.071e-04)
+  p=1.5, b=12.0, eps=0.0250: ratio=  4.750129 (gap=+9.278e-06)
+  p=1.5, b=25.0, eps=0.0120: ratio=  4.750138 (gap=+4.925e-07)
+  p=2.0, b= 5.0, eps=0.0600: ratio= 12.085986 (gap=+1.488e-03)
+  p=2.0, b=12.0, eps=0.0250: ratio= 12.087439 (gap=+3.501e-05)
+  p=2.0, b=25.0, eps=0.0120: ratio= 12.087472 (gap=+1.860e-06)
+  p=3.0, b= 5.0, eps=0.0600: ratio=101.735782 (gap=+1.656e+00)
+  p=3.0, b=12.0, eps=0.0250: ratio=103.391132 (gap=+5.048e-04)
+  p=3.0, b=25.0, eps=0.0120: ratio=103.391610 (gap=+2.687e-05)
+
+ALL VERIFICATION CHECKS PASS

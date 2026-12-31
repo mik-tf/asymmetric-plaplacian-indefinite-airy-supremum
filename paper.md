@@ -2,7 +2,7 @@
 title: "Sharp Concave p-Airy Supremum Without Symmetry for Indefinite Sturm-Liouville Weights"
 description: "For any p in (1, infinity) and any continuous, possibly asymmetric concave weight on [-1, 1] positive somewhere, the ratio of the first two positive Dirichlet p-Laplacian eigenvalues lies strictly below the p-Airy supremum (|a_{1,p}|/|a'_{1,p}|)^{p+1}, approached by steep linear tents and asymmetric tilts."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 34L15 (primary); 34B24, 34L40, 47J10 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822297](https://doi.org/10.5281/zenodo.25822297). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -496,7 +496,7 @@ This work is restricted to one-dimensional regular Dirichlet problems $-(|u'|^{p
 
 This archive holds the Lean 4 project (`lean/`, with statement file `lean/Challenge.lean`, verified library `lean/AsymPLapAiry/Core.lean`, and axiom audit `lean/AxiomsCheck.lean`), pure-Python verification and figure scripts (`code/`), archived verification and Lean build outputs (`results/`), figures (`figures/`), and an introduction (`intro/`).
 
-The code and data are archived at https://github.com/mik-tf/asymmetric-plaplacian-indefinite-airy-supremum; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/asymmetric-plaplacian-indefinite-airy-supremum (DOI: 10.5281/zenodo.25822297).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

@@ -2,7 +2,7 @@
 title: "Turning points without symmetry: an introduction to sharp concave p-Airy eigenvalue ratios"
 description: "A plain-language introduction to the paper: how any continuous concave weight on [-1, 1] positive somewhere, even without reflection symmetry, keeps the ratio of the first two positive p-Laplacian eigenvalues strictly below the p-Airy supremum."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "Turning points without symmetry: p-Airy ratios"
 
 **Keywords.** $p$-Laplacian; indefinite Sturm-Liouville problem; asymmetric concave weight; eigenvalue ratio; $p$-Airy function; turning point.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822297](https://doi.org/10.5281/zenodo.25822297). This text is licensed under CC BY 4.0.*
 
 # From symmetric strings to asymmetric p-Laplacian weights {#sec.intro}
 

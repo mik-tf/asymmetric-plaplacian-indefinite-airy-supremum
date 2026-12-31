@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-31. (DOI: [10.5281/zenodo.25822297](https://doi.org/10.5281/zenodo.25822297))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822297.svg)](https://doi.org/10.5281/zenodo.25822297)
 
 For $1 < p < \infty$ and any continuous (not necessarily even) concave weight $w \in C([-1, 1])$ with $\max_{[-1,1]} w > 0$, this research paper proves that the ratio of the first two positive Dirichlet eigenvalues of $-(|u'|^{p-2}u')' = \lambda w(x)|u|^{p-2}u$ on $(-1, 1)$ satisfies the strict universal bound $\lambda_{2,p}^+(w)/\lambda_{1,p}^+(w) < (|a_{1,p}|/|a'_{1,p}|)^{p+1}$ ($= 12.087474040854\dots$ at $p = 2$), where $a'_{1,p} < 0$ and $a_{1,p} < a'_{1,p}$ are the first stationary point and first zero (moving left from $t = 0$) of the recessive $p$-Airy solution $(|Y'|^{p-2}Y')' = t|Y|^{p-2}Y$.
 
@@ -39,7 +41,7 @@ The Lean 4 verification project (`lean/`) builds cleanly (`lake build`, exit 0) 
 
 ## Cite as
 
-Michaël Perreault, *Sharp Concave p-Airy Supremum Without Symmetry for Indefinite Sturm-Liouville Weights*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Sharp Concave p-Airy Supremum Without Symmetry for Indefinite Sturm-Liouville Weights*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
